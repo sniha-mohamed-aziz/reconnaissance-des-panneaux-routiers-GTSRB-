@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Reconnaissance de panneaux routiers — GTSRB
 
 Prototype académique de classification d'images de panneaux routiers sur 43 classes avec OpenCV, CLAHE, TensorFlow/Keras et Streamlit.
@@ -113,3 +114,6 @@ Les graines aléatoires ne garantissent pas des résultats strictement identique
 
 - GTSRB : https://benchmark.ini.rub.de/gtsrb_dataset.html
 - Streamlit : https://docs.streamlit.io/
+=======
+# reconnaissance-des-panneaux-routiers-GTSRB-
+>>>>>>> d65d885d3fc1c5f2c2863b601c2c8110460b5c89
